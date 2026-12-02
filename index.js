@@ -1,3 +1,5 @@
+const http = require('http');
+http.createServer((req, res) => res.end('OK')).listen(Number(process.env.PORT) || 10000, '0.0.0.0');
 const TelegramBot = require('node-telegram-bot-api');
 const fs = require('fs');
 const path = require('path');
